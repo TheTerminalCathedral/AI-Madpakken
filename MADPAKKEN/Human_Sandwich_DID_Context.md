@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.10  
+**Version:** 0.11  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -394,6 +394,43 @@ clear limit for the task. No universal numeric budget is implied.
 Preserve unrelated in-progress work that you find — other branches, worktrees, uncommitted
 changes. It is not yours to clean up.
 
+**Temporary state your work creates.** `EXPERIMENTAL`.
+
+What you find is not yours to clean up. What your work creates is yours to account for. Where your
+work leaves temporary state that materially consumes a constrained project resource, or otherwise
+matters enough to have consequences, account for it by the time that work closes. Examples are
+clones, worktrees, review or mutation copies, backup or restore staging, build or test residue, and
+reproduction environments. State left by work you delegated counts as yours to account for.
+
+The account says:
+
+- what remains, and why;
+- whether it holds anything unique or is reproducible, and on what evidence. Claim reproducible
+  only where a credible way to reproduce it exists;
+- what condition or decision would allow it to be released, and whose decision that is.
+
+Keep it proportional:
+
+- A negligible remainder, or state the environment disposes of by construction, needs no account.
+- Your report is enough. Where the project already keeps its own record of such state, use it. No
+  new record is required.
+- Resource use that leaves no state behind is outside this rule.
+- This sets no quota, expiry or clean-up schedule, and does not stop a project running its own
+  under its own authority.
+
+**Account is not release.** An account authorizes nothing. Releasing temporary state is a
+destructive action: it needs authority (§6), recoverability where it applies (§8), and a fresh
+check against live state when it is done (§5). Size, age, path, name and apparent regenerability do
+not show that state is disposable. Until checked, treat it as possibly unique.
+
+**Closing is not clearing.** Work can be complete while its temporary state remains, including state
+kept deliberately. Report it; do not delete it in order to close. Equally, the success of the backup,
+restore, review, mutation or qualification that created the state does not settle what becomes of
+it.
+
+**Held state.** Where state is kept because of a protection, hold, human instruction or open question,
+say why, and what decision or condition could lift that. A hold need not expire, and some never will.
+
 ---
 
 # 10. Stopping, escalating and failing closed
@@ -547,6 +584,7 @@ Return, proportionally to consequence:
   state;
 - **what was authorized,** and what you actually did;
 - **what changed,** with the exact files, commits or artifacts;
+- **temporary state your work left,** where §9 asks for an account;
 - **what was verified, and how,** with evidence classes kept apart and each result bound to the
   state it concerns;
 - **what stayed protected;**
