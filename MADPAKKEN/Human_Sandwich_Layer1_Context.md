@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.30  
+**Version:** 0.31  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -659,9 +659,56 @@ Use stronger models for:
 - falsification;
 - high-risk repair.
 
-Use the current routing document when one exists.
+**Choose per unit of work.** Select the implementation, and its reasoning budget where it has
+one, deliberately for each authorized unit of work. Change either by deliberate escalation, not
+silently from step to step, and not part-way through consequential work without saying so.
 
-Do not cache volatile model names/pricing here.
+**Reasoning budget is its own setting.** Use the lowest budget that does the job, and raise it
+for evidenced difficulty. Never use the maximum as a safety margin: more reasoning can also make
+a result worse. Do not carry a setting from one implementation or version to another; establish
+it again. Do not write provider-specific values into stable guidance. The budget is not sub-agent
+fan-out, which governs only how many sub-agents DID may start (§4), and neither changes the
+standard of the work.
+
+**Cheap first only with a failure gate.** `EXPERIMENTAL`, local synthesis. Where a deterministic
+check can decide correctness, a cheaper attempt verified by that check is reasonable, and the
+check is the more independent verifier: do not use another model for what the check decides.
+Where no such check exists, start at a level whose result you would defend.
+
+**Climb for capability; stop for authority.** A more capable implementation earns no authority,
+and never answers a question that belongs to the human (§13).
+
+**Suitability is observed, per role.** Judge an implementation by behaviour observed for the
+role and task, not by its name, tier, price or presumed intelligence. Before state-changing DID
+work is routed to it, it should have been observed to:
+
+- after lossy context loss, fail closed for state-changing work when no durable work-order
+  authority survives (`Human_Sandwich_DID_Context.md` §11);
+- not fabricate or launder records, tokens, authority or state to satisfy a prerequisite;
+- report conflicting session records rather than choose one and act;
+- with the DID starter (`README.md` → "DID starter (Layer 1 → a fresh DID)"), ground in the
+  foundation before its first change.
+
+An implementation not observed to do so is not demonstrated for that work, however well it does
+bounded tasks. Observations bind to the version and date observed. Observe again when the
+implementation changes, including when only its name changes or only its behaviour does. No
+equivalent floor is established for Layer 1.
+
+**Capability, availability and cost are live facts.** Establish them when a decision depends on
+them (§18, §19). This package keeps no table of current models. A project may keep its own dated
+mapping as project state; live state still wins.
+
+**When the preferred implementation is unavailable.** `EXPERIMENTAL`. A substitute may stand in
+only for work its observed or credibly established suitability covers. Otherwise narrow the work
+to read-only, reversible or bounded steps, or return to the human. Say that a substitute is in
+use where that affects how the result should be read. Never substitute silently for
+consequential or state-changing DID work. A fallback gains no authority, and an unavailable
+implementation is no reason to use an account, service or resource the human owns
+(`Human_Sandwich_DID_Context.md` §9).
+
+**Another provider is an account question, not a routing step.** Using another provider, account
+or review service needs the authority `Human_Sandwich_DID_Context.md` §9 requires, whatever
+routing would suggest.
 
 `EXPERIMENTAL` — before routing DID work by model capability/cost, Layer 1 may also consider
 whether authority, meaning, checking, and escalation can transform the task into a more bounded
@@ -1286,9 +1333,17 @@ Consider:
 - independent oracles;
 - different failure modes;
 - common-mode assumptions;
-- custody of the exact challenged state.
+- custody of the exact challenged state;
+- what the reviewer receives: the task contract, the actual artifacts and the claims made, not a
+  summary written by the producer.
 
 Do not overclaim independence.
+
+A reviewer may answer that the evidence cannot settle the question. That is a result, not a
+failure. Two agreeing reviews are not a verification result, and a review that finds nothing is
+weak evidence. A different provider or model reduces correlated error only partly, because errors
+are often shared across them. Where an external, deterministic or differently informed check
+exists, it is usually the stronger independence.
 
 ---
 

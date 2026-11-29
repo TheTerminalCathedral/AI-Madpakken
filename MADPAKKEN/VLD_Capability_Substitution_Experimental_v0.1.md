@@ -1,10 +1,11 @@
 # VLD Capability Substitution — Experimental Field Hypothesis
 
-**Version:** 0.7
+**Version:** 0.8
 **Date:** 2026-09-14
 **Status:** EXPERIMENTAL FIELD HYPOTHESIS — not established doctrine, not a validated model-tier routing law
 **Positioning:** Experimental companion to Verification-Locked Development
-(`The_Sandwich_Alignment_Skewer.md`) and to `Model_Routing_and_Effort_Policy.md`. Not a new
+(`The_Sandwich_Alignment_Skewer.md`) and to model selection in `Human_Sandwich_Layer1_Context.md`
+§12. Not a new
 named methodology alongside the Human Sandwich Model, VLD, Information Buffet, or Chef's Test — it
 owns one bounded experimental question about those methods' downstream effect on model routing.
 **Maturity:** Several local operational observations from live governed project work — repeated
@@ -974,9 +975,9 @@ them together:
 > lower-cost model to the transformed task?
 
 HUMAN SHOULD remains authority. This document creates no new authority, no new methodology name,
-and no standing model-tier default. See `Model_Routing_and_Effort_Policy.md` for where its
-routing consequence is recorded, and `Model_Routing_Current_Mappings.md` for current named
-mappings — this document introduces neither.
+and no standing model-tier default. Its routing consequence is recorded in
+`Human_Sandwich_Layer1_Context.md` §12. The package keeps no current named mappings, and this
+document introduces none.
 
 ---
 
@@ -988,7 +989,7 @@ Update or supersede this document only through an explicit, human-authorised rev
 same convention as Chef's Test and Documentation Delta.
 
 This document, and the small references to it in `Human_Sandwich_Layer1_Context.md`,
-`Human_Sandwich_DID_Context.md`, `Model_Routing_and_Effort_Policy.md`,
-`The_Sandwich_Alignment_Skewer.md`, and `README.md`, are designed to be removable together
-without requiring changes to the Human Sandwich Model, VLD itself, Information Buffet, Chef's Test, or
-`Model_Routing_Current_Mappings.md`, if field review (§11) disposes of this experiment as `DROP`.
+`Human_Sandwich_DID_Context.md`, `The_Sandwich_Alignment_Skewer.md`, and `README.md`, are
+designed to be removable together without requiring changes to the Human Sandwich Model, VLD
+itself, Information Buffet or Chef's Test, if field review (§11) disposes of this experiment as
+`DROP`.

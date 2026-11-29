@@ -476,7 +476,7 @@ simulated restricted client, not in native field use.
 ## Reading order
 
 1. **The operational context for your role.** Read it first and in full. It is that role's
-   operating manual, and it tells you which of items 2–8 to read and when.
+   operating manual, and it tells you which of items 2–7 to read and when.
 
    1a. **`Human_Sandwich_Layer1_Context.md`** — Layer 1 / COULD. How a fresh Layer 1
        conversation starts, new-project vs existing-project onboarding, the existing-project
@@ -524,26 +524,18 @@ simulated restricted client, not in native field use.
    placement, ownership, retirement and removal is preserved. Marked `EXPERIMENTAL`; see
    "Maintaining this package" below for what that status does and does not mean.
 
-7. **`Model_Routing_and_Effort_Policy.md`** — stable, cross-project model-routing and
-   reasoning-effort policy: how to select model capability and effort for an authorized
-   downstream task. Its dated, volatile companion, **`Model_Routing_Current_Mappings.md`**,
-   records the maintainer's reference choice of named models and effort levels that currently
-   implement that policy — not a default for every human using the package — is marked
-   `EXPERIMENTAL`, and must be re-checked against live product/account state before use — see
-   "Maintaining this package" below.
-
-8. **`VLD_Capability_Substitution_Experimental_v0.1.md`** — experimental field hypothesis that
+7. **`VLD_Capability_Substitution_Experimental_v0.1.md`** — experimental field hypothesis that
    verification-locked task transformation can reduce residual model judgment and permit
-   lower-cost routing on sufficiently bounded/checkable work. A companion to items 3 and 7, not
-   a new methodology in its own right. Marked `EXPERIMENTAL`; see "Maintaining this package"
-   below for what that status does and does not mean.
+   lower-cost routing on sufficiently bounded/checkable work. A companion to item 3 and to model
+   selection in `Human_Sandwich_Layer1_Context.md` §12, not a new methodology in its own right.
+   Marked `EXPERIMENTAL`; see "Maintaining this package" below for what that status does and does
+   not mean.
 
 Items 1–7 are general to Human Sandwich Model projects and contain no project-specific or
-volatile project state, with the deliberate, dated exception of item 7's current-mappings
-companion. Items 5 (Chef's Test), 6 (Documentation Delta), and 8 (VLD Capability Substitution)
-are likewise general and fully supplied, but their explicit `EXPERIMENTAL` maturity labels are
-not project-specific or volatile details to be stripped out — they are part of those documents'
-meaning.
+volatile project state. Items 5 (Chef's Test), 6 (Documentation Delta), and 7 (VLD Capability
+Substitution) are likewise general and fully supplied, but their explicit `EXPERIMENTAL` maturity
+labels are not project-specific or volatile details to be stripped out — they are part of those
+documents' meaning.
 
 ## What is authoritative, and what is not
 
@@ -573,16 +565,11 @@ meaning.
   the human asks for it, is not an always-on scanner, produces `COULD` options rather than
   authorised work, may conclude that no material gap exists, and creates no persistent
   ownership map.
-- **`Model_Routing_and_Effort_Policy.md` (item 7) is stable, cross-project policy**, not
-  project state or account state. Its companion, `Model_Routing_Current_Mappings.md`, is
-  explicitly operational and volatile — it may change independently of the policy itself and
-  carries no authority over engineering decisions.
-- **The routing policy (item 7) and its mappings companion are supported by a separate
-  research/evidence record, maintained outside this package.** It documents provenance —
-  inherited methods, local synthesis, residual uncertainty — for the routing revision. It is
-  not part of this package, is not required to use this package, and is not itself operational
-  authority or doctrine.
-- **`VLD_Capability_Substitution_Experimental_v0.1.md` (item 8) is a supplied experimental field
+- **Model selection has no separate document.** Its stable rules are in
+  `Human_Sandwich_Layer1_Context.md` §12 and §28. The package keeps no table of
+  current models: capability, availability and cost are established live when a decision
+  depends on them.
+- **`VLD_Capability_Substitution_Experimental_v0.1.md` (item 7) is a supplied experimental field
   hypothesis, not authority and not a validated routing law.** It does not claim VLD makes
   weaker models smarter, does not define current model/vendor mappings, and carries no authority
   over meaning, scope, or acceptance — HUMAN SHOULD remains authority. It remains
@@ -632,17 +619,6 @@ The bump is one minor step (0.9 → 0.10 → 0.11; 1.1 → 1.2), once per affect
 promotion. Purely typographic or whitespace corrections with no plausible behavioural effect need
 not bump. Earlier publications are not renumbered. A document without a `Version:` field, this
 file among them, is not given one for symmetry.
-
-`Model_Routing_and_Effort_Policy.md` follows the same convention: a stable canonical filename
-without a version suffix, internal `Version:`/`Status:` metadata, and no current model names,
-pricing, or account state. Update it only when a stable routing mechanism itself changes.
-
-Current model/effort mappings belong in `Model_Routing_Current_Mappings.md` only, dated and
-marked `EXPERIMENTAL`. Update it when the mapping changes; this does not require touching the
-stable policy file.
-
-Pricing and product/account availability are never cached in either routing document — they
-are re-derived from live sources whenever a decision actually depends on them.
 
 `Nuke_Testing_Experimental_v0.1.md` is an active package member but is explicitly
 `EXPERIMENTAL` — unlike the doctrine documents above, it is not published/accepted stable
