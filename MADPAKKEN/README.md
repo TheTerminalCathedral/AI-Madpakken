@@ -9,8 +9,8 @@ This directory holds the cold-start package for the two machine roles of a Human
   validates results, records evidence, and stops or escalates at the authority boundary.
 
 The human remains **HUMAN / SHOULD**, the authority boundary that decides what is authorised.
-Either machine role may be performed by Codex, Claude, another model, a local toolchain, or,
-for DID, a human operator. **Layer 1 and DID are roles, not vendor or model names.**
+Either machine role may be performed by any model, a local toolchain, or, for DID, a human
+operator. **Layer 1 and DID are roles, not vendor or model names.**
 
 Both machine roles cold-start from this package directly. HUMAN starts a fresh Layer 1 with the
 official launcher below. Layer 1 starts a fresh DID by opening its work order with the official

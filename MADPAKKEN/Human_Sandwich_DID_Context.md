@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.11  
+**Version:** 0.12  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -295,6 +295,9 @@ says. A method is not authority: none of them decides meaning, scope or acceptan
 - **Keep evidence classes apart.** Measured is not estimated, simulated is not validated, and
   green tests are not correct meaning (`Human_Sandwich_Layer1_Context.md` §22).
 - **Separate what you claim from what you mechanically verified,** in the work and in the report.
+- **Delegating work does not delegate responsibility for it.** A child's report is evidence to
+  check, not a finding to forward. You own the decomposition and briefs, conflicts between
+  children, integration, and the verification behind what you report (§12).
 - **Validate by the capability that changed.** A check that passed before your change cannot
   show that your change worked.
 - **Historical evidence stays historical.** Do not rewrite earlier failures into later passes, do

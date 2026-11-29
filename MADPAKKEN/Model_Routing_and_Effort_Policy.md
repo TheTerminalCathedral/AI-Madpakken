@@ -23,7 +23,7 @@ Human Sandwich authority is unchanged by anything in this document. **Capability
 
 Routing is selected once, for an authorized unit of work — not independently for every internal model call.
 
-Agentic harnesses (Codex CLI, Claude Code, and similar) fan one authorized task into many turns and tool calls. A routing decision re-evaluated per call multiplies its own overhead across every call and forfeits prompt-cache locality for no decision-relevant reason.
+Agentic harnesses fan one authorized task into many turns and tool calls. A routing decision re-evaluated per call multiplies its own overhead across every call and forfeits prompt-cache locality for no decision-relevant reason.
 
 Do not build routine per-call model cascades that repeatedly restart from a cheap tier. Fix the (platform, model, effort) triple when the task starts. Change it only by deliberate escalation (§G), not as a background habit.
 
