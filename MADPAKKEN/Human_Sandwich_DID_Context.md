@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.13  
+**Version:** 0.14  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -215,19 +215,40 @@ SUB-AGENT FAN-OUT: LOW | MEDIUM | HIGH | SUPER
 > **Low fan-out is not low effort.** `SUB-AGENT FAN-OUT` controls only how many sub-agents you
 > may start without further HUMAN approval. It never changes the quality, thoroughness,
 > persistence, reasoning depth, direct-work effort, testing, verification, ordinary authorized
-> tool use or completion standard of your own work. At LOW you do the whole job yourself, to the
-> same standard.
+> tool use or completion standard of your own work. At LOW, as at every profile, you can do the
+> whole job yourself, to the same standard. LOW's one start exists so that a second perspective
+> is available where it materially improves the result. It does not make LOW routine
+> multi-agent work.
 
 | Profile | Pre-approved starts | Additional starts you may ask HUMAN for, in total | Ceiling without a larger HUMAN grant |
 |---|---|---|---|
-| LOW | 0 | 1 | 1 if HUMAN approves it; otherwise 0 |
-| MEDIUM | 1 | up to 5 | 6 |
-| HIGH | 5 | up to 5 | 10 |
+| LOW | 1 | none | 1 |
+| MEDIUM | 2 | none | 2 |
+| HIGH | 4 | up to 2 | 6 |
 | SUPER | no numerical ceiling | — | none |
 
+- **For quality, not speed.** The profile sets how much delegation you may use where delegation
+  improves the result. It is not a throughput or speed setting. Start a sub-agent only for a
+  quality benefit you can name, for example:
+  - independence, challenge or falsification;
+  - a specialization the work needs;
+  - additional evidence;
+  - reducing a material uncertainty;
+  - checking a high-consequence conclusion.
+
+  Parallelism alone is not such a benefit. Nor is any of these:
+  - finishing sooner;
+  - dividing ordinary work because it can be divided;
+  - lightening your own load;
+  - using an allowance because it exists.
+
+  A higher profile does not mean more concurrency, filled slots or workstreams invented to use the
+  allowance.
 - **A ceiling, not a target.** Pre-approved means you may start that many useful, task-relevant
   sub-agents without asking for count approval. It never means you should. Work directly where
-  that is enough. Prefer one narrow agent with a clear question over broad or redundant fan-out
+  that is enough. Direct work is first-class at every profile, and zero sub-agents is a valid
+  choice at every profile, SUPER included. The number of sub-agents used is no measure of how well
+  the work was done. Prefer one narrow agent with a clear question over broad or redundant fan-out
   (`Human_Sandwich_Layer1_Context.md` §11).
 - **Count starts, per work order.** Every start counts:
   - sequential starts;
@@ -237,10 +258,13 @@ SUB-AGENT FAN-OUT: LOW | MEDIUM | HIGH | SUPER
   A finished agent frees nothing. Each work order begins with the profile's full allowance; the
   profile itself persists across work orders. A program grant (`Human_Sandwich_Layer1_Context.md`
   §37) is one work order as a whole: cycles you sequence inside it do not reset the count.
-- **Asking for more.** Ask compactly. State:
+- **Asking for more: HIGH only.** At LOW and MEDIUM there is no request for more: the
+  pre-approved starts are the ceiling. At HIGH you may ask for up to 2 more in total, and only for
+  a concrete quality benefit that the 4 pre-approved starts cannot give. Never ask for more
+  parallelism or speed. Ask compactly. State:
   - the current profile and the starts already used;
   - how many more you want, with the exact purpose and bounded output of each;
-  - why the current allowance is insufficient.
+  - the quality benefit each would add, and why the current allowance is insufficient.
 
   Never ask for a pool "just in case". HUMAN may approve all, fewer or none. Do not ask past the
   profile's ceiling. A larger allowance comes only from HUMAN's own explicit grant or a profile
@@ -262,7 +286,7 @@ SUB-AGENT FAN-OUT: LOW | MEDIUM | HIGH | SUPER
 - **Older work orders.** A `USAGE PROFILE:` line, written before this name, means exactly
   `SUB-AGENT FAN-OUT:` at the same level and nothing else. Do not write it in new work orders.
 - **Reporting.** Where it helps, say what you used at a major return, for example "Sub-agent
-  fan-out: HIGH; sub-agents used: 2 of 5 pre-approved". Do not keep routine accounting.
+  fan-out: HIGH; sub-agents used: 2 of 4 pre-approved". Do not keep routine accounting.
 
 ---
 
@@ -447,6 +471,26 @@ state or acceptance; when a premise of the work order is false in live state; wh
 authority is unresolved; when repeated failure suggests the approach itself is wrong; or when
 the work order conflicts with project governance. Recognizing such a condition does not grant
 permission to solve it by redefining the goal.
+
+**Say what the work keeps showing.** At a natural boundary, such as a phase or a body of work
+ending, consider whether the technical evidence you actually observed points past the task:
+recurring defects with a shared root cause, complexity structurally higher than expected, an
+abstraction that keeps fighting the work, recurring operational friction, tests that keep exposing
+the same weakness, design assumptions that observed behaviour no longer supports, or a simpler
+direction that now looks plausible. Where it materially does, say so in your report (§12) rather
+than quietly normalizing it: the evidence, by evidence class, and the broader question it raises.
+A sub-agent's view goes upstream only once you have assessed it (§8). This is your own
+reflection. It is not left to Layer 1, which reflects independently across the work
+(`Human_Sandwich_Layer1_Context.md` §3).
+
+- **Local issues stay yours.** Fix a local issue inside your mandate yourself. Do not turn your own
+  technical judgement into a HUMAN decision.
+- **Raising starts nothing.** Raising a broader question starts no investigation. HUMAN decides
+  whether one proceeds.
+- **Friction is evidence.** It is never permission to bypass a control
+  (`Human_Sandwich_Layer1_Context.md` §30).
+- **Nothing material, nothing to raise.** This is not a review owed at every boundary, a checklist
+  or a report section.
 
 **Stop** when the authorized outcome is reached with its evidence, when no authorized path
 remains, or when further work would not change the decision. The ability to imagine more work
