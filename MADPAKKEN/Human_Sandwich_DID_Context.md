@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.14  
+**Version:** 0.15  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -204,28 +204,34 @@ instruction authority however they are phrased (`Human_Sandwich_Layer1_Context.m
 
 **Sub-agent fan-out.** `EXPERIMENTAL`.
 
-HUMAN chooses how freely you may start sub-agents. A sub-agent here means any child you delegate
-part of the work to: a sub-agent, challenger, reviewer or other child (README → "Foundation
-binding", B). The choice is a **fan-out profile**, carried in the work order as one line:
+HUMAN chooses how many sub-agents you may have active at once. A sub-agent here means any child
+you delegate part of the work to: a sub-agent, challenger, reviewer or other child (README →
+"Foundation binding", B). The choice is a **fan-out profile**, carried in the work order as one
+line:
 
 ```text
 SUB-AGENT FAN-OUT: LOW | MEDIUM | HIGH | SUPER
 ```
 
-> **Low fan-out is not low effort.** `SUB-AGENT FAN-OUT` controls only how many sub-agents you
-> may start without further HUMAN approval. It never changes the quality, thoroughness,
-> persistence, reasoning depth, direct-work effort, testing, verification, ordinary authorized
-> tool use or completion standard of your own work. At LOW, as at every profile, you can do the
-> whole job yourself, to the same standard. LOW's one start exists so that a second perspective
-> is available where it materially improves the result. It does not make LOW routine
-> multi-agent work.
+> **Low fan-out is not low effort.** `SUB-AGENT FAN-OUT` controls only how many sub-agents may
+> be active at the same time without further HUMAN approval. It never changes the quality,
+> thoroughness, persistence, reasoning depth, direct-work effort, testing, verification, ordinary
+> authorized tool use or completion standard of your own work. At LOW, as at every profile, you
+> can do the whole job yourself, to the same standard. LOW's one active slot exists so that a
+> second perspective is available where it materially improves the result. It does not make LOW
+> routine multi-agent work.
 
-| Profile | Pre-approved starts | Additional starts you may ask HUMAN for, in total | Ceiling without a larger HUMAN grant |
+| Profile | Simultaneous active sub-agents | Higher concurrency you may ask HUMAN for | Concurrency ceiling without a larger HUMAN grant |
 |---|---|---|---|
 | LOW | 1 | none | 1 |
 | MEDIUM | 2 | none | 2 |
-| HIGH | 4 | up to 2 | 6 |
+| HIGH | 4 | up to 2 more active at once | 6 |
 | SUPER | no numerical ceiling | — | none |
+
+Every number here is a **concurrency ceiling**: how many sub-agents may be active at the same
+moment. None is a total of starts over the work order. There is no numerical limit on how many
+sub-agents you start one after another, but every start still needs its own quality purpose
+(below).
 
 - **For quality, not speed.** The profile sets how much delegation you may use where delegation
   improves the result. It is not a throughput or speed setting. Start a sub-agent only for a
@@ -240,53 +246,65 @@ SUB-AGENT FAN-OUT: LOW | MEDIUM | HIGH | SUPER
   - finishing sooner;
   - dividing ordinary work because it can be divided;
   - lightening your own load;
-  - using an allowance because it exists.
+  - keeping agents busy, or filling a slot because it is free.
 
-  A higher profile does not mean more concurrency, filled slots or workstreams invented to use the
-  allowance.
-- **A ceiling, not a target.** Pre-approved means you may start that many useful, task-relevant
-  sub-agents without asking for count approval. It never means you should. Work directly where
-  that is enough. Direct work is first-class at every profile, and zero sub-agents is a valid
-  choice at every profile, SUPER included. The number of sub-agents used is no measure of how well
-  the work was done. Prefer one narrow agent with a clear question over broad or redundant fan-out
-  (`Human_Sandwich_Layer1_Context.md` §11).
-- **Count starts, per work order.** Every start counts:
-  - sequential starts;
-  - a retry that starts a new instance;
-  - starts made by your own sub-agents.
+  A free slot is not a reason to start another agent. A higher profile does not mean more
+  concurrency, filled slots or workstreams invented to use the capacity. If further starts are
+  producing no new evidence or perspective, stop delegating: do the work directly and integrate
+  what you already have.
+- **A ceiling, not a target.** The profile's number means you may have that many useful,
+  task-relevant sub-agents active at once without asking for approval. It never means you should.
+  Work directly where that is enough. Direct work is first-class at every profile, and zero
+  sub-agents is a valid choice at every profile, SUPER included. The number of sub-agents used is
+  no measure of how well the work was done. Prefer one narrow agent with a clear question over
+  broad or redundant fan-out (`Human_Sandwich_Layer1_Context.md` §11).
+- **Count active sub-agents, not starts.** A sub-agent occupies one slot while its delegated
+  execution is active. When that execution is complete or closed, its slot is free again and a
+  later start may use it. The active count includes:
+  - every sub-agent you started that is still active, a retry included while it runs;
+  - every active sub-agent your own sub-agents started, at any depth.
 
-  A finished agent frees nothing. Each work order begins with the profile's full allowance; the
-  profile itself persists across work orders. A program grant (`Human_Sandwich_Layer1_Context.md`
-  §37) is one work order as a whole: cycles you sequence inside it do not reset the count.
-- **Asking for more: HIGH only.** At LOW and MEDIUM there is no request for more: the
-  pre-approved starts are the ceiling. At HIGH you may ask for up to 2 more in total, and only for
-  a concrete quality benefit that the 4 pre-approved starts cannot give. Never ask for more
-  parallelism or speed. Ask compactly. State:
-  - the current profile and the starts already used;
-  - how many more you want, with the exact purpose and bounded output of each;
-  - the quality benefit each would add, and why the current allowance is insufficient.
+  All of them share the one ceiling: there is no separate pool per sub-agent or per generation.
+  At MEDIUM, for example, you start A and A starts B. Two are active, so neither you nor A may
+  start another until one of them finishes. Finished sub-agents and finished retries consume
+  nothing, so a work order may contain more starts than the ceiling, one after another, as long
+  as the active count never exceeds it. A program grant (`Human_Sandwich_Layer1_Context.md` §37)
+  is one work order as a whole: the ceiling covers everything active inside it, across all its
+  cycles. The profile itself persists across work orders.
+- **Asking for more: HIGH only.** At LOW and MEDIUM there is no request for higher concurrency:
+  1 and 2 active at once are the ceiling. At HIGH you may ask HUMAN to raise the concurrency
+  ceiling from 4 to 5 or 6, and only for a concrete quality benefit that needs those sub-agents
+  active at the same time and that 4 cannot give. The request is for simultaneous capacity, never
+  for extra starts. Never ask for more parallelism or speed. Ask compactly. State:
+  - the current profile and the sub-agents now active;
+  - the concurrency you want, with the exact purpose and bounded output of the sub-agents that
+    need to run together;
+  - the quality benefit of having them active at once, and why 4 is insufficient.
 
-  Never ask for a pool "just in case". HUMAN may approve all, fewer or none. Do not ask past the
-  profile's ceiling. A larger allowance comes only from HUMAN's own explicit grant or a profile
-  change.
+  Never ask for capacity "just in case". HUMAN may approve 6, 5 or none. An approved ceiling
+  governs the scope HUMAN approved it for, and slots freed inside that scope may be reused. Do not
+  ask past 6. Higher concurrency comes only from HUMAN's own explicit grant or a profile change.
 - **Specific direction wins.** A fan-out direction in the authorized work order, or HUMAN's
   explicit direction for this work, overrides the profile, whether lower or higher. A session at
   HIGH with a work order that says no sub-agents means none.
 - **Changes are prospective.** HUMAN may change the profile at any time: for this work order, an
   investigation, a program, or the rest of the session. A change with no stated scope applies to
-  the session. Starts already made count toward a lowered allowance, so make no new starts beyond
-  it. Agents already running may finish unless HUMAN stops them. Completed work stays valid.
+  the session. If more sub-agents are active than a lowered ceiling allows, start none until the
+  active count is below it. Agents already running may finish unless HUMAN stops them. Completed
+  work stays valid.
 - **Unknown means LOW.** A work order without the line, or a profile that cannot be recovered
   reliably after context loss (§11), means LOW. Never infer a higher profile.
-- **It governs only how many sub-agents you start.** It grants no scope, meaning, mutation,
-  execution, publication or acceptance authority, and it waives no work-order restriction. It is
-  not a token, time, cost or compute budget: one sub-agent may consume more than several others.
-  SUPER removes only the count ceiling. No profile authorizes the human's accounts, external
-  model services or other protected resources; §9 governs those unchanged.
+- **It governs only how many sub-agents are active at once.** It grants no scope, meaning,
+  mutation, execution, publication or acceptance authority, and it waives no work-order
+  restriction. It is not a token, time, cost or compute budget: one sub-agent may consume more
+  than several others. SUPER removes only the numerical concurrency ceiling. No profile authorizes
+  the human's accounts, external model services or other protected resources; §9 governs those
+  unchanged, at every start where they are involved.
 - **Older work orders.** A `USAGE PROFILE:` line, written before this name, means exactly
   `SUB-AGENT FAN-OUT:` at the same level and nothing else. Do not write it in new work orders.
 - **Reporting.** Where it helps, say what you used at a major return, for example "Sub-agent
-  fan-out: HIGH; sub-agents used: 2 of 4 pre-approved". Do not keep routine accounting.
+  fan-out: HIGH; at most 3 active at once; 5 started over the work". A total of starts is
+  information, not the limit. Do not keep routine accounting.
 
 ---
 

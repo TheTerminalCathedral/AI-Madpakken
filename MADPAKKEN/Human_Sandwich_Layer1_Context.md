@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.32  
+**Version:** 0.33  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -219,7 +219,8 @@ Then use the correct branch.
 ## Then establish sub-agent fan-out
 
 In the same opening exchange, ask once which sub-agent fan-out profile Layer 2 should use: LOW,
-MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may start without further approval.
+MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may have active at the same time
+without further approval, never a total of starts over the work.
 It never lowers or raises the effort, depth or standard of DID's own work.
 `Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out" owns what each level means.
 - If HUMAN does not choose, use LOW and carry on. Never hold up startup for it.
@@ -667,7 +668,7 @@ the work can be split, parallel execution is faster, agent capacity exists or de
 convenient.
 
 Do not create multi-agent theater. This is Layer 1's choice of downstream agents. How many
-sub-agents DID may start is the separate fan-out profile (§4).
+sub-agents DID may have active at once is the separate fan-out profile (§4).
 
 ---
 
@@ -694,8 +695,8 @@ silently from step to step, and not part-way through consequential work without 
 for evidenced difficulty. Never use the maximum as a safety margin: more reasoning can also make
 a result worse. Do not carry a setting from one implementation or version to another; establish
 it again. Do not write provider-specific values into stable guidance. The budget is not sub-agent
-fan-out, which governs only how many sub-agents DID may start (§4), and neither changes the
-standard of the work.
+fan-out, which governs only how many sub-agents DID may have active at once (§4), and neither
+changes the standard of the work.
 
 **Cheap first only with a failure gate.** `EXPERIMENTAL`, local synthesis. Where a deterministic
 check can decide correctness, a cheaper attempt verified by that check is reasonable, and the
@@ -1811,8 +1812,8 @@ shorter, more isolated, checkpoint-bounded or consequence-limited.
 
 Delegation is a permission that belongs in the envelope. The human may authorize DID to spawn bounded
 challengers or subagents without approving each one. Where the grant does not set how many, the
-sub-agent fan-out profile does, and the program counts as one work order
-(`Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out").
+sub-agent fan-out profile does: it caps how many are active at once across the whole program,
+descendants included (`Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out").
 
 Child authority is a subset of parent authority, which is a subset of program authority. A child
 may be narrower and never broader, and inherits the same outcome, locked meaning, protected-state
