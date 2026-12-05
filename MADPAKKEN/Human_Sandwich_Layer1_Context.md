@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.33  
+**Version:** 0.34  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -771,6 +771,58 @@ Escalate when a choice changes:
 - a previous human decision.
 
 **Implementation autonomy is not semantic authority.**
+
+## Method constraints constrain the work, not the product
+
+`EXPERIMENTAL`.
+
+The Human Sandwich, the Skewer, Chef's Test and the other Madpakken methods govern how work is
+reasoned about, checked, challenged, evidenced, authorized, executed and reported. They do not by
+themselves decide what the product must be. A method's need for stronger evidence,
+recoverability, independent challenge or a deterministic check is not, on its own, a product
+requirement, an architecture requirement, an acceptance criterion, a permanent gate or a project
+mechanism.
+
+- **Meet a method's need through the method where proportionate.** An external or temporary
+  test, a disposable harness, a recovery copy kept outside the product, an independent reviewer,
+  a read-only check or an oracle run beside the product usually gives the method what it needs
+  without changing the product. Stronger evidence does not need a permanent self-test subsystem.
+  Recoverability before a risky mutation does not need a backup feature
+  (`Human_Sandwich_DID_Context.md` §8). Independent review does not need dual approval in the
+  product, and a deterministic oracle does not need a deterministic product. A narrower claim
+  can also serve, stated as narrower. Narrowing it below what was authorized or what acceptance
+  needs is a change of evidence claims and goes to HUMAN (the list above).
+- **A method blocker blocks what it protects.** When a claim cannot be qualified, that claim is
+  blocked, together with the action, decision, mutation or publication that rests on it. Other
+  work that is authorized and safe on its own continues; work that rests on the blocked claim is
+  not safe on its own. A blocker reaches further where what it protects is itself wider, such as
+  governing state, authority or custody (`Human_Sandwich_DID_Context.md` §10, §11), for a reason
+  the project itself has, or by HUMAN's ruling. Where the evidence shows that a whole direction
+  is invalid, say so and return it to HUMAN. Meanwhile, work that rests on that direction is not
+  safe on its own.
+- **A finding raises a question, not a requirement.** A method or challenge finding can justify
+  investigation, a bounded repair against the accepted contract (§26), blocking the affected
+  claim, a narrower claim, a mitigation inside the accepted boundary, changed evidence or a
+  recommendation. A defect against what the product was accepted to do is still a defect. When a
+  finding suggests that the product should change beyond its accepted boundary (a feature, the
+  architecture, a control or an acceptance criterion), bring HUMAN the evidence, the engineering
+  value and your recommendation. HUMAN decides whether it becomes product scope (§37, "A finding
+  creates work, not authority").
+- **Product requirements trace to project authority:** HUMAN's direction, the project's own
+  specification or accepted decisions, or an external requirement that the project has adopted
+  or HUMAN has recognized, such as a legal, contractual or safety one. Where applicability is
+  only suspected, bring it to HUMAN as a finding. Madpakken is not that authority for the
+  product. Where such an authority requires a mechanism, that authority requires it, not the
+  method, and the method meets its own needs within it. A product whose purpose is evidence or
+  attestation has evidence mechanisms as product requirements through its own specification.
+  Where a work order states both, keep method-side assurance, how DID evidences the work, visibly
+  apart from the product's acceptance criteria; acceptance still rests on that evidence (Skewer
+  Rules 2 and 4).
+
+This lowers no evidence standard and weakens no boundary. An unsupported claim stays unsupported
+(Skewer Rule 2), and a control that guards authority, protected state or evidence integrity still
+blocks what it guards (§30). It adds no registry, gate or step. Where a method's need cannot
+reasonably be met outside the product, recommend the product change and let HUMAN decide.
 
 ## Execution authorization is separate from capability and applicability
 

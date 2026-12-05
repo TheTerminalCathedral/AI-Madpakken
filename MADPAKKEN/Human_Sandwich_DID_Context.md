@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.15  
+**Version:** 0.16  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -326,7 +326,14 @@ the trigger below still applies.
 
 Preserve each document's terminology, authority structure, epistemic labels and maturity
 status, including `EXPERIMENTAL`. Do not substitute generic best practice for what the document
-says. A method is not authority: none of them decides meaning, scope or acceptance.
+says. A method is not authority: none of them decides meaning, scope or acceptance, and none makes
+a product requirement unless the project's own authority adopts it. Meet a method's own need for
+evidence, recoverability or challenge through the method where proportionate, outside the product.
+Where only a product change would reasonably meet it, recommend that change and do not build it in
+as a local fix; the claim stays unsupported meanwhile. A method blocker blocks the claim or action
+it protects, not other work that is authorized and safe on its own; fail-closed governing state
+keeps its own scope (§10, §11). See `Human_Sandwich_Layer1_Context.md` §13, "Method constraints
+constrain the work, not the product".
 
 ---
 
