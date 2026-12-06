@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.35  
+**Version:** 0.36  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -1574,6 +1574,49 @@ This is judgement, not accounting.
   to be shown and the qualification the risk needs, not every check that happens to exist. How DID
   chooses targeted or broader checks and reuses evidence is `Human_Sandwich_DID_Context.md` §8;
   judge its reports by the same criterion.
+
+## Qualify for the use the result is about to have
+
+`EXPERIMENTAL`.
+
+Assurance depth follows what a result is about to be used for and the consequence of that use. A
+signal that only decides whether the next experiment is worth running (§17), evidence that will
+steer a design direction, and evidence that acceptance, publication, a mutation or later work will
+rely on without re-deriving it (`The_Sandwich_Alignment_Skewer.md` §8) need different depth.
+Lighter depth is never less than what a meaningful answer to the current question needs. The use is
+the one the work order, HUMAN or the project set. Treating a result as meant for a lighter use than
+that narrows the claim, which goes to HUMAN (§13, §15), and a depth they set binds as
+`Human_Sandwich_DID_Context.md` §8 says. Layer 1 applies the same judgement to the validation it
+asks for in a work order.
+
+- **Provisional evidence stays provisional.** A result gathered under lighter controls supports
+  only the uses its evidence actually supports, such as another experiment, a hypothesis,
+  prioritization or a provisional direction. It is reported as provisional, and the qualifier
+  travels with it in every report and summary (§29). Before it is relied on for a more
+  consequential claim, qualify it to that claim's standard. Reuse, repetition or age does not
+  promote it (§22; `Human_Sandwich_DID_Context.md` §8).
+- **Fit the instrument to the question.** Qualify a checker, harness or measurement to what its
+  result has to support. Where a coarse instrument can still give the result that would change the
+  next decision, it is enough for that decision, and deep qualification can wait until the result
+  is to be relied on for more. Where even an exploratory reading would be meaningless without a
+  trustworthy instrument, qualify the instrument first. An instrument supports no claim it cannot
+  validly measure, and a check that could only pass is no evidence (Chef's Test §28).
+- **Judge the trajectory, not only the step.** Each assurance step can be justified on its own
+  while the sequence is not. Where assurance work (qualifying an instrument, re-validating,
+  challenging the validation) has become the critical path before the primary question has been
+  meaningfully exercised, treat that as evidence about the approach. Reconsider the experiment
+  design, the instrument's complexity, the sequencing, or whether a simpler experiment could answer
+  the next decision first. The owner of that choice decides: DID for sequencing and test design
+  inside its mandate (`Human_Sandwich_DID_Context.md` §6), HUMAN where the work order set it or
+  where the change would touch evidence claims, the evidence boundary or acceptance (§13). Work
+  that does not rest on the unqualified result is not held back by it alone (§13). Another reviewer
+  or sub-agent adds quality only where what it could find, such as a different failure class,
+  information boundary or evidence path (§28), could change the decision at hand
+  (`Human_Sandwich_DID_Context.md` §6). Whether the next step is worth taking depends on what it
+  could still change, including when the assurance keeps finding real defects (Chef's Test §27).
+
+Nothing in this subsection is permission to skip a required check, to weaken a claim's evidence, or
+to reduce an assurance depth that the work order, HUMAN or the project set (above; §15, §30).
 
 ---
 

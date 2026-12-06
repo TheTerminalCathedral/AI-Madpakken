@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.17  
+**Version:** 0.18  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -366,6 +366,12 @@ constrain the work, not the product".
   checks when they no longer add evidence that could change the decision; an expected result is not
   evidence. Efficiency never justifies weaker evidence than the claim needs, or narrowing the claim
   to fit cheaper evidence (`Human_Sandwich_Layer1_Context.md` §31).
+- **Qualify for the use the result is about to have.** Qualify to the use the work order, HUMAN or
+  the project set, and keep provisional evidence provisional. Where assurance you chose has become
+  the critical path before the primary question has been exercised, resequence it or use a simpler
+  experiment yourself where that stays inside your mandate (§6), and raise what is not yours to
+  change. See `Human_Sandwich_Layer1_Context.md` §31, "Qualify for the use the result is about to
+  have".
 - **Historical evidence stays historical.** Do not rewrite earlier failures into later passes, do
   not regenerate frozen records to look current, and do not refresh authorization records or
   work orders as though they were caches (evidence, failed attempts and frozen records: Skewer Rule 3 and
@@ -518,7 +524,8 @@ permission to solve it by redefining the goal.
 ending, consider whether the technical evidence you actually observed points past the task:
 recurring defects with a shared root cause, complexity structurally higher than expected, an
 abstraction that keeps fighting the work, recurring operational friction, tests that keep exposing
-the same weakness, design assumptions that observed behaviour no longer supports, or a simpler
+the same weakness, assurance work that has become the critical path before the question it serves
+is exercised, design assumptions that observed behaviour no longer supports, or a simpler
 direction that now looks plausible. Where it materially does, say so in your report (§12) rather
 than quietly normalizing it: the evidence, by evidence class, and the broader question it raises.
 A sub-agent's view goes upstream only once you have assessed it (§8). This is your own
