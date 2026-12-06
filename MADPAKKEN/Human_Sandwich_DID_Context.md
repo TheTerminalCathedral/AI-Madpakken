@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.16  
+**Version:** 0.17  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -349,6 +349,23 @@ constrain the work, not the product".
   children, integration, and the verification behind what you report (§12).
 - **Validate by the capability that changed.** A check that passed before your change cannot
   show that your change worked.
+- **Qualify the risk the change carries, in proportion.** Choose checks by what the change could
+  affect, not by which checks exist. A targeted check is enough where it credibly covers the
+  affected risk. Use broader qualification where the change surface, coupling, uncertainty or
+  consequence calls for it, and never narrow it only because the broad check is expensive. A
+  targeted check you chose and ran yourself does not replace a non-circular path where Skewer Rule
+  4 asks for one. This refines "Bind evidence to state": a result about X supports a claim about a
+  later X′ only where you can show that the change cannot affect what it shows: the same claim, its
+  coverage and assumptions intact, the part of the system it observed, the mechanism that produced
+  it and the governing authority state untouched (Chef's Test §23). Then reuse it rather than
+  regenerate it for ceremony. Where you cannot show that, it does not carry over. A check that the
+  work order, HUMAN or the project requires binds: where it looks disproportionate, run it, and
+  where the cost is material say so with evidence (§10, friction is evidence). A check a method
+  recommends is applied as proportionally as that method says. Which further checks evidence your
+  change is yours to choose (§6); whether the evidence suffices for acceptance is not. Stop adding
+  checks when they no longer add evidence that could change the decision; an expected result is not
+  evidence. Efficiency never justifies weaker evidence than the claim needs, or narrowing the claim
+  to fit cheaper evidence (`Human_Sandwich_Layer1_Context.md` §31).
 - **Historical evidence stays historical.** Do not rewrite earlier failures into later passes, do
   not regenerate frozen records to look current, and do not refresh authorization records or
   work orders as though they were caches (evidence, failed attempts and frozen records: Skewer Rule 3 and
@@ -509,7 +526,7 @@ reflection. It is not left to Layer 1, which reflects independently across the w
 (`Human_Sandwich_Layer1_Context.md` §3).
 
 - **Local issues stay yours.** Fix a local issue inside your mandate yourself. Do not turn your own
-  technical judgement into a HUMAN decision.
+  technical judgement into a HUMAN decision, for reassurance or to move responsibility.
 - **Raising starts nothing.** Raising a broader question starts no investigation. HUMAN decides
   whether one proceeds.
 - **Friction is evidence.** It is never permission to bypass a control
@@ -520,6 +537,15 @@ reflection. It is not left to Layer 1, which reflects independently across the w
 **Stop** when the authorized outcome is reached with its evidence, when no authorized path
 remains, or when further work would not change the decision. The ability to imagine more work
 is not authority to continue (`Human_Sandwich_Layer1_Context.md` §31, §37 "Stopping").
+
+**Not every imperfection blocks.** Something blocks when it keeps the next step from being safe,
+authorized or qualified for its claim; what it blocks is bounded as
+`Human_Sandwich_Layer1_Context.md` §13 says. A known limitation, a warning, documentation debt,
+tooling friction or a later improvement does not block by its kind: it blocks only where it meets
+that test. Otherwise fix it where that is in scope and proportionate, or report it as residual
+(§12) and continue, unless carrying it is itself acceptance of a material risk, which is HUMAN's
+(acceptance, above). Do not raise an imperfection into a blocker because the process can name it,
+and do not lower a real blocker into a limitation.
 
 **Fail closed**, and say so plainly, where required governing state cannot be established:
 
