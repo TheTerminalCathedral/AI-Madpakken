@@ -347,6 +347,19 @@ Those are valid engineering results.
 
 > **If the sanctioned evidence cannot support the claim, the system must not report the claim as verified.**
 
+The converse holds as well.
+
+Evidence that can support a claim keeps that ability until something actually takes it away.
+
+A later failure in the same campaign, an interruption, or a fault in whatever read the tests is not, by itself, such a thing. A changed candidate, dependency, condition or governing authority can be, for the evidence it actually reaches, and so can a defect the failure reveals in the product, test, oracle or runner that evidence relied on. That may be none of it, some of it or all of it.
+
+> **A later failure invalidates only the evidence it can actually affect.**
+> **A pass whose assumptions have changed no longer supports the claim it once did.**
+
+The same holds for whatever reads the evidence. A parser, summary or gate that misreads a valid result is a defect in the reader, not in the result, once that is shown on evidence the reader did not produce. Repair the reader and read the preserved result again where it is sufficient; otherwise produce it again. Repairing the reader does not change what the authorized rule accepts.
+
+Keeping evidence does not make it stronger. It supports at most the claim it supported when it was produced.
+
 ## RULE 3 — Preserve what needs to remain capable of disagreeing
 
 A baseline is useful because it can disagree.

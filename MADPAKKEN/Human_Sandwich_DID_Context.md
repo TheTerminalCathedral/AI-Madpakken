@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.19  
+**Version:** 0.20  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -377,6 +377,45 @@ constrain the work, not the product".
   work orders as though they were caches (evidence, failed attempts and frozen records: Skewer Rule 3 and
   `Human_Sandwich_Layer1_Context.md` §27; authorization records and work orders:
   `Human_Sandwich_Layer1_Context.md` §9).
+- **A stopped campaign keeps its valid evidence.** `EXPERIMENTAL`. A failure, interruption or change
+  that stops a qualification campaign invalidates only the evidence it can actually affect, which
+  may be none, some or all of it (Skewer Rule 2). Apply the reuse test above to each completed
+  result: one you can show the cause leaves intact in its claim, coverage, assumptions, observed
+  part, producing mechanism and authority state keeps its value; one you cannot is not reused,
+  however recently it passed.
+  - **Recover by the cause.** Establish what actually stopped the campaign: a product, test, oracle
+    or fixture defect, a fault in the orchestration that ran or judged the tests, an environment or
+    resource failure, an interruption, a changed candidate or dependency, or a question of
+    authority. Resume from the earliest evidence boundary that cause reaches, not from the start by
+    default and not from wherever the process stopped. Re-establish the candidate and the conditions
+    the reused results depend on; where their identity cannot be established, those results do not
+    carry over. Where a full rerun is simpler and safer than the analysis, rerun.
+  - **A checkpoint is an evidence boundary.** It is worth resuming from only where it shows what
+    ran, against which candidate, under which relevant conditions, over what scope and with what
+    result. A position in a script is not one.
+  - **A gate is not authority** (Skewer Rule 2, Rule 4). A parser, summary or gate that misreads
+    results does not invalidate the evidence it misread, once the misreading is shown on evidence
+    the gate did not produce. Repair it and re-evaluate the preserved output where that output is
+    sufficient and still trustworthy; rerun only where it is not. Repairing a gate so it applies the
+    rule HUMAN or the project set, including an exception they already authorized, within that
+    exception's scope, is yours where the gate is within your authorized scope and not protected
+    state (§6, §9). Changing the rule, or extending the exception past where it applies, is not;
+    where its applicability is unclear, return it (§10).
+  - **Recovery does not rewrite history.** The failure, its cause, and what was repaired, reused and
+    rerun stay recoverable from the ordinary record (above; Skewer Rule 3). No separate report is
+    owed, and your report (§12) does not present recovered evidence as though no failure occurred.
+  - **Parallel test execution is a scheduling choice.** Shard or parallelize tests only while they
+    are independent and their results stay valid. Keep serial or isolated what shares mutable state
+    or a contended resource, or measures timing, throughput or performance. Choose the degree from
+    the suite and the host: more workers are not faster by default. Test processes, workers and
+    shards are not sub-agents; the fan-out profile (§6) neither limits nor counts them, unless they
+    delegate work to an AI sub-agent, which §6 governs as usual.
+  - **Resumability is proportional.** Preserve stage evidence where losing completed valid work
+    would be materially costly; ordinary test output may be all a small project needs. Preserved
+    evidence supports only the claims its binding justifies and keeps its evidence class: a
+    checkpoint does not promote provisional evidence ("Qualify for the use the result is about to
+    have", above), a recovery copy is not authority (below), and stage outputs left behind are
+    temporary state (§9).
 - **Name trust anchors.** Verify your use of a trusted tool; do not necessarily re-prove the tool
   itself. A trust anchor is a declared assumption boundary, not a proof: where the tool's own
   correctness becomes consequential enough, move the boundary and verify more, within your
