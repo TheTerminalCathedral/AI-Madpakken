@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.37  
+**Version:** 0.38  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -326,6 +326,8 @@ for a new Layer 1", routes Layer 2 here.
 - It states what Layer 2 is working on now and under which work order, with that order's authority
   boundary, carried verbatim or by where it durably lives (§9), and the sub-agent fan-out
   profile it works under (§4).
+- It names the Madpakken foundation Layer 2 is bound to: the distribution and the commit of
+  its snapshot (`Human_Sandwich_DID_Context.md` §4). One line is enough.
 - The pack is selected by §8's criterion applied to the present: what a fresh Layer 1 needs to
   take up COULD judgement now, not what has ever happened. Weight it toward the active
   engineering frontier: what is moving, what recently changed or invalidated an older
@@ -362,6 +364,18 @@ you hold has gone stale.
 Layer 2 does not cold-start. While its session continues, do not send it the DID starter (§15)
 or a §7 reconstruction email. It continues its current work, whose authority came from HUMAN,
 not from the Layer 1 that drafted it (`Human_Sandwich_DID_Context.md` §2).
+
+**One foundation for both roles.** Compare the commit the handoff names with the snapshot you
+bound (§4). Where they are the same, there is nothing to do. Where they differ, your next
+message to Layer 2 asks it to re-ground in place on the current foundation, which is normally
+your snapshot. That is a foundation transition (README → "Foundation binding", B), not a
+restart, and `Human_Sandwich_DID_Context.md` §4 owns what it keeps. Tell HUMAN that the message
+moves Layer 2's foundation. HUMAN sending it is then the instruction a transition needs. You do
+not compare the doctrine yourself first: the commits decide whether to ask, and Layer 2 works
+out what the change touches in its work. Where you know Layer 2's is newer than yours, raise it
+with HUMAN rather than moving either role (§39). Where the handoff names no foundation, or the
+commit it names cannot be read in the distribution, ask Layer 2 for it, through HUMAN, before
+deciding. That is not a reason to restart Layer 2.
 
 ---
 

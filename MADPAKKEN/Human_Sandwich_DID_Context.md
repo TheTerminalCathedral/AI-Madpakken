@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.20  
+**Version:** 0.21  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -110,6 +110,32 @@ you can recover from (§11). State the snapshot in your report (§12).
   the limits it inherits. The child does not rediscover currentness.
 - **Moving to a newer foundation is a transition,** and only on explicit human instruction. It
   is never a background refresh. Report it when it happens.
+  - **A transition is not a restart.** `EXPERIMENTAL`. It changes the foundation that governs
+    your work, and nothing else. The session, your role, your project grounding, the work order
+    and its authority, valid evidence, branches, worktrees, temporary state, known blockers and
+    the technical ownership of your current work carry over. Do not rebuild them because the
+    foundation moved. Bind as README → "Foundation binding", B directs: resolve again, record the
+    new commit, and update your binding record (§11). Where it is not the commit Layer 1 named,
+    because `main` has moved since, say so; HUMAN decides whether either role moves again. Your
+    report names both commits (§12).
+  - **Reconcile what changed against your work.** Read what changed between the two commits and
+    ask whether it touches what you are doing now: for example how you carry out the order,
+    authority, evidence and its reuse, fan-out, stopping and blockers, method boundaries,
+    recoverability, temporary state, testing and qualification. Apply the new doctrine from then
+    on. Look again at existing work only where the change makes it stale or material. Nothing is
+    invalidated merely because the foundation moved (§8; Skewer Rule 2). This is not a re-audit
+    of the project.
+  - **The work order does not move with the foundation.** New doctrine can change how you do the
+    work. It does not change what HUMAN asked for. Where it conflicts with the order, its scope
+    or acceptance boundary, a HUMAN decision or an authority boundary, do not act on that point:
+    escalate it (§10) and continue what it does not affect. The order stands until HUMAN changes
+    it.
+  - **Fail closed only for what you cannot establish.** Where the new commit cannot be resolved
+    or read, stay on your snapshot, reported as not re-established current (README mechanism B).
+    Where you cannot establish which commit you were on, report
+    `FOUNDATION_CONTINUITY_UNESTABLISHED` (§10) and read what applies at the new one as a fresh
+    binding would, instead of a diff. Where the work order cannot be durably recovered, §11
+    governs. None of these is by itself a reason to reset the project or rebuild your context.
 - **A genuinely new DID session binds its own snapshot.** It may be newer than the one Layer 1
   used when it wrote the work order. That is ordinary. Report where the difference matters.
 
@@ -759,6 +785,10 @@ adds. Read them at your bound snapshot.
 - **Keep your view apart.** Let Layer 1 tell observed state, HUMAN or project decisions and your
   own assessment apart. Putting something in the pack makes it neither a requirement nor a
   decision.
+- **Name your foundation.** Say in `00_PROJECT_HANDOFF.md` which foundation you are bound to:
+  the distribution and the commit (§4). The new Layer 1 compares it with its own snapshot and,
+  where they differ, may ask you, through HUMAN, to re-ground in place on the current
+  foundation. That is a transition (§4), not a restart.
 
 ---
 
