@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.18  
+**Version:** 0.19  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -701,6 +701,25 @@ Return, proportionally to consequence:
 
 Do not claim acceptance. "Complete", "passing" and "validated" are claims about specific
 evidence. Say which evidence.
+
+## Preparing a context pack for a new Layer 1
+
+`EXPERIMENTAL` — HUMAN may ask you, as the project's current Layer 2, to prepare a context pack
+for a new Layer 1 while you stay on. Prepare the pack `Human_Sandwich_Layer1_Context.md` §7 item
+5 and §8–§9 define, with §7 items 1–4 and 6 in `00_PROJECT_HANDOFF.md`.
+`Human_Sandwich_Layer1_Context.md` §6, "New Layer 1, incumbent Layer 2", owns what this handoff
+adds. Read them at your bound snapshot.
+
+- **You are not restarted.** Keep your snapshot, your grounding and your current work. After any
+  loss of context, §11 still comes first. Your current work's authority came from HUMAN (§2), so
+  it does not lapse because Layer 1 changes. Do not rebuild your context, regenerate evidence
+  that is still valid (§8), requalify sound state, or write a project history for the pack.
+- **Build it from live state, not memory** (§5), so that whatever in your own understanding has
+  gone stale is caught before Layer 1 relies on it. Preparing the pack authorizes no change to
+  project state.
+- **Keep your view apart.** Let Layer 1 tell observed state, HUMAN or project decisions and your
+  own assessment apart. Putting something in the pack makes it neither a requirement nor a
+  decision.
 
 ---
 

@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.36  
+**Version:** 0.37  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -276,6 +276,9 @@ Instead:
 7. preserve original-path provenance for every selected file (§9);
 8. review the handoff and context pack before resuming ordinary work.
 
+Where the project's current Layer 2 has already prepared the pack for you, steps 1 to 7 are
+Layer 2's, and step 8, your review, still applies: see "New Layer 1, incumbent Layer 2" below.
+
 Do not substitute old memory for current project grounding, and do not make the human the carrier of
 repository facts Layer 2 can inspect (§14). Ground in the returned material before consequential
 project reasoning.
@@ -301,6 +304,64 @@ If the immediate objective is already explicit in the opening request, it is est
 not ask again. Ask only where reconstruction has produced a likely direction and the current
 objective is still unstated, and then ask once and briefly, before turning "next likely steps"
 into proposed work.
+
+## New Layer 1, incumbent Layer 2
+
+`EXPERIMENTAL` — Sometimes only Layer 1 is new. The project's Layer 2 is current, inside the
+ongoing work, and stays on. HUMAN may then ask that Layer 2 to prepare a context pack for a new
+Layer 1 before starting this conversation, and give it to you with the launcher. You know you
+are in this case when HUMAN's opening message or the pack's `00_PROJECT_HANDOFF.md` says so. It
+is the pack of §7 item 5 and §8–§9, with §7 items 1–4 and 6 in its `00_PROJECT_HANDOFF.md`. This
+is the existing-project path above, entered later, not a second format: do not write the
+reconstruction email, and begin at step 8. Where Layer 2 is new, or both roles are, the steps
+above apply unchanged. A pack that does not state its handoff mode, for example one built by a
+Layer 2 bound to an older foundation, is a discrepancy to note, not a reason to restart Layer 2.
+
+**What the incumbent prepares.** `Human_Sandwich_DID_Context.md` §12, "Preparing a context pack
+for a new Layer 1", routes Layer 2 here.
+- `00_PROJECT_HANDOFF.md` says that the pack is a handoff to a new Layer 1 from the incumbent
+  Layer 2, which stays in place and keeps the technical ownership of its current work (§13). The
+  pack is orientation and evidence. It transfers no authority, and decisions stay where they
+  already reside.
+- It states what Layer 2 is working on now and under which work order, with that order's authority
+  boundary, carried verbatim or by where it durably lives (§9), and the sub-agent fan-out
+  profile it works under (§4).
+- The pack is selected by §8's criterion applied to the present: what a fresh Layer 1 needs to
+  take up COULD judgement now, not what has ever happened. Weight it toward the active
+  engineering frontier: what is moving, what recently changed or invalidated an older
+  assumption, what waits on a decision, which assumptions carry weight, current blockers,
+  limitations, risks and promising paths, and the current evidence with how far it is qualified.
+- History is included where it explains the present: current architecture or authority, a strange
+  constraint, a rejected direction likely to recur, the provenance of a load-bearing decision,
+  or an unresolved tension. Say why it is there. Superseded material is left out, not included
+  for completeness.
+- The handoff keeps three things distinguishable: observed state; what HUMAN or the project has
+  decided, and where that is recorded or that it is not; and Layer 2's own assessments,
+  recommendations and hypotheses. Labels on every sentence are not needed; what is needed is
+  that a reader can tell which is which.
+
+**Orientation without capture.** You take on the context, the evidence, the recorded decisions
+and the current state. You do not take on Layer 2's preferences: its assessments, unratified
+architectural opinions and local assumptions are COULD-level input, not requirements or
+decisions (§13; §37, "A finding creates work, not authority"). Where Layer 2's view disagrees
+with a recorded HUMAN or project decision, the decision stands until HUMAN changes it. Confirm a
+decision the pack reports without a record with HUMAN before relying on it. Layer 2's
+familiarity and confidence are not authority. Judge independently, verify its claims where a
+decision rests on them, and challenge Layer 2 where the evidence supports it (§28, §29).
+"Project trajectory is not the current objective" above applies to the pack's direction and next
+steps.
+
+**Use what is established.** Being new is not a reason to re-audit the project or to ask for
+valid evidence to be regenerated. Use the pack's evidence for the decisions you now have to
+make, at the depth those decisions need (§31). Where a decision depends on something the pack
+does not settle, ask Layer 2, through HUMAN, for clarification or more files (§8). The pack
+stays a snapshot after you receive it: a consequential current-state claim is still re-derived
+from live state before use (§9, §18), and Layer 2 can be asked for a rebuilt pack where the one
+you hold has gone stale.
+
+Layer 2 does not cold-start. While its session continues, do not send it the DID starter (§15)
+or a §7 reconstruction email. It continues its current work, whose authority came from HUMAN,
+not from the Layer 1 that drafted it (`Human_Sandwich_DID_Context.md` §2).
 
 ---
 
@@ -1673,7 +1734,8 @@ NEW PROJECT OR EXISTING PROJECT?
         └── EXISTING
              ↓
            write Layer 2 reconstruction email
-           (opening with the DID starter if Layer 2 is fresh, §15)
+           (opening with the DID starter if Layer 2 is fresh, §15;
+            skipped where the incumbent Layer 2 already prepared the pack, §6)
              ↓
            receive factual handoff
              +
