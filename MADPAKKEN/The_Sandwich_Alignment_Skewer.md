@@ -360,6 +360,10 @@ The same holds for whatever reads the evidence. A parser, summary or gate that m
 
 Keeping evidence does not make it stronger. It supports at most the claim it supported when it was produced.
 
+The same question applies to a comparison. A before/after comparison supports a conclusion about a change only where both sides make the same claim. Where something that defines the claim changed between them, such as the population tested, the scope, the oracle or checker, what a gate accepts or how skips are read, or the definition of what is measured, the difference may measure that change rather than the change under investigation. Comparing across such a difference is still legitimate where the difference is itself what is being studied.
+
+> **Hold the claim constant, or the difference may only be measuring the claim.**
+
 ## RULE 3 — Preserve what needs to remain capable of disagreeing
 
 A baseline is useful because it can disagree.

@@ -2,27 +2,8 @@ AI Madpakken foundation pointer
 Generated at publication by the maintainer's tooling. Not edited by hand.
 Rule: MADPAKKEN/README.md, "Foundation binding", "Resolving through the foundation pointer".
 
-foundation: 17
-commit: 950e9150c1d4e7fdeff56bedd75c4773eb479d2a
+foundation: 18
+commit: this
 
-This commit carries only this pointer. Apart from this file its content is identical to
-the commit named above. A reader that cannot resolve main binds the commit named above;
-a reader that resolved main directly, or holds a supplied snapshot, binds the commit it has.
-Read on the host's file page (https://github.com/TheTerminalCathedral/AI-Madpakken/blob/main/FOUNDATION.txt), this pointer establishes currentness.
-Read from any other copy, including raw.githubusercontent.com, it does not.
-
-Check at that commit:
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/FOUNDATION.txt
-
-Files at that commit:
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/README.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/README.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/LICENSE
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/Critical_Mass_v0.1.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/Documentation_Delta_Experimental_Layer1_Rule_v0.1.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/Human_Sandwich_DID_Context.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/Human_Sandwich_Layer1_Context.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/Nuke_Testing_Experimental_v0.1.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/The_Human_Sandwich_Model.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/The_Sandwich_Alignment_Skewer.md
-https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/950e9150c1d4e7fdeff56bedd75c4773eb479d2a/MADPAKKEN/VLD_Capability_Substitution_Experimental_v0.1.md
+"commit: this" marks the foundation commit's own copy. It names no commit id, so read on
+main it resolves nothing: the pointer commit for this foundation is not published yet.
