@@ -36,15 +36,17 @@ Before any substantive answer:
    It must name a commit by its full 40-character id. Then read FOUNDATION.txt at that
    commit, https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/<id>/FOUNDATION.txt
    and record that commit only if that copy states the same foundation number and says
-   "commit: this".
+   "commit: this". A direct fetch of any address above counts, whatever your tool
+   labels it (for example "crawled"); a search result or snippet does not.
 2. At that commit, read README.md, then MADPAKKEN/README.md, and follow it into your role's
    operating context.
 3. Those canonical documents govern your role and operating rules; do not substitute memory,
    earlier chats, summaries or generic best practice for them.
-4. If you cannot resolve or read the required foundation, say so plainly and do not proceed as
-   though grounded. Do not ask HUMAN for individual files. Ask for one complete snapshot, the
-   repository's ZIP (GitHub: Code → Download ZIP), and ground in it as its MADPAKKEN/README.md
-   → "Foundation binding" directs. Never call it current main.
+4. If neither way gives you a commit, say so plainly and do not proceed as though grounded.
+   Bind no foundation you did not resolve here as above: not from memory, earlier chats,
+   summaries, search results or an earlier copy. Do not ask HUMAN for individual files. Ask
+   for one complete snapshot, the repository's ZIP (GitHub: Code → Download ZIP), and ground
+   in it as its MADPAKKEN/README.md → "Foundation binding" directs. Never call it current main.
 ```
 
 This block is copied verbatim from [`MADPAKKEN/README.md`](MADPAKKEN/README.md), section

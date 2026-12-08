@@ -51,15 +51,17 @@ Before any substantive answer:
    It must name a commit by its full 40-character id. Then read FOUNDATION.txt at that
    commit, https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/<id>/FOUNDATION.txt
    and record that commit only if that copy states the same foundation number and says
-   "commit: this".
+   "commit: this". A direct fetch of any address above counts, whatever your tool
+   labels it (for example "crawled"); a search result or snippet does not.
 2. At that commit, read README.md, then MADPAKKEN/README.md, and follow it into your role's
    operating context.
 3. Those canonical documents govern your role and operating rules; do not substitute memory,
    earlier chats, summaries or generic best practice for them.
-4. If you cannot resolve or read the required foundation, say so plainly and do not proceed as
-   though grounded. Do not ask HUMAN for individual files. Ask for one complete snapshot, the
-   repository's ZIP (GitHub: Code → Download ZIP), and ground in it as its MADPAKKEN/README.md
-   → "Foundation binding" directs. Never call it current main.
+4. If neither way gives you a commit, say so plainly and do not proceed as though grounded.
+   Bind no foundation you did not resolve here as above: not from memory, earlier chats,
+   summaries, search results or an earlier copy. Do not ask HUMAN for individual files. Ask
+   for one complete snapshot, the repository's ZIP (GitHub: Code → Download ZIP), and ground
+   in it as its MADPAKKEN/README.md → "Foundation binding" directs. Never call it current main.
 ```
 
 It is a launcher, not a summary of the package. It tells a blank model how to enter; the package
@@ -85,10 +87,13 @@ https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/main/FOUNDAT
 It must name a commit by its full 40-character id. Then read FOUNDATION.txt at that commit,
 https://raw.githubusercontent.com/TheTerminalCathedral/AI-Madpakken/<id>/FOUNDATION.txt
 and record that commit only if that copy states the same foundation number and says
-"commit: this".
-If main cannot be resolved either way, or cannot be read here, do not ask HUMAN for
-individual files. Ask for one complete snapshot, the repository's ZIP (GitHub: Code →
-Download ZIP), and bind to it only as its MADPAKKEN/README.md → "Foundation binding" directs.
+"commit: this". A direct fetch of any address above counts, whatever your tool labels it
+(for example "crawled"); a search result or snippet does not.
+If main cannot be resolved either way, or cannot be read here, bind no foundation you did not
+resolve here as above: not from memory, earlier chats, summaries, search results or an earlier
+copy. Do not ask HUMAN for individual files. Ask for one complete snapshot, the repository's
+ZIP (GitHub: Code → Download ZIP), and bind to it only as its MADPAKKEN/README.md →
+"Foundation binding" directs.
 Never call it current main.
 Madpakken governs your role, operating rules, methods, recovery and authority semantics. The
 authorized work order below governs the concrete task and the authority granted for it, within
@@ -175,6 +180,12 @@ or API. Where the documents can be read but the commit cannot, resolve through t
 pointer (below). Where that fails as well, say so and record the snapshot as unestablished. Do
 not invent a revision, and do not treat documents read at the branch as bound to any commit.
 
+Only three things bind a fresh context, each tried only where the one before it failed: a commit
+resolved from `main`; a commit resolved through the foundation pointer; a snapshot HUMAN supplies
+for grounding ("Grounding from a supplied snapshot"). A foundation known from memory, an earlier
+conversation, a summary, a search result or an earlier copy is none of these, whatever its
+number. It is never bound, not even as currentness unestablished.
+
 ### Resolving through the foundation pointer
 
 `EXPERIMENTAL` — Some environments can read the distribution's files over plain HTTP but cannot
@@ -227,6 +238,10 @@ that was read but fails a check is not a reason to try the raw file. Do not fall
 documents read at `main`, to a shortened id, or to an id from memory, an earlier conversation, a
 summary or the file's history. Continue with "Grounding from a supplied snapshot".
 
+Nothing outside that list is a reason not to bind. A pointer read by a direct fetch of the
+exact addresses in steps 1–2 that passes them binds X, subject to "Other commit ids" below. Do
+not then ask HUMAN for a snapshot, and do not keep an older foundation you already knew of.
+
 **What it establishes.**
 
 - **Immutable binding.** Everything governing is read at X, which cannot change.
@@ -246,7 +261,10 @@ summary or the file's history. Continue with "Grounding from a supplied snapshot
 - **Residual.** A change pushed to `main` outside the publication rule would leave the pointer
   naming an older foundation while every check above passes. The maintainer's checks catch that;
   the reading side cannot. Nor can the reading side detect a reading tool that serves the page
-  from its own cache, index or preview. A pointer seen in a search result, snippet or preview is
+  from its own cache, index or preview. That is a residual, not a check: a fetch of the exact
+  file-page address is a file-page read whatever the tool labels the retrieval, for example
+  "crawled", "cached" or a crawl date. Retrieval labels and search-engine freshness are not
+  foundation authority, for or against. A pointer seen in a search result, snippet or preview is
   not a file-page read.
 
 **Other commit ids.** Where `main` can also be resolved directly, direct resolution governs. It
@@ -342,8 +360,8 @@ foundation.
 An uploaded, pasted, attached or local copy of this package is a transport or cache of
 foundation content, not proof of currentness. It stands in for the foundation only where its
 content is established to match the resolved commit. Where no commit can be resolved, it may be
-used under the identity that can actually be established, but it is never represented as
-current canonical Madpakken. None of the following substitutes for reading the governing
+used under the identity that can actually be established, as "Grounding from a supplied
+snapshot" directs, but it is never represented as current canonical Madpakken. None of the following substitutes for reading the governing
 document at the bound snapshot: a filename, snippet, search result, summary, handoff paraphrase,
 remembered wording, earlier conversation, or project-local copy.
 
@@ -376,7 +394,8 @@ A prompt that cites a version, path or rule the bound document does not contain 
 kind of discrepancy. Do not reconcile it by preference. Work that does not consequentially
 depend on a Madpakken method may continue from mechanically established project state where it
 is otherwise authorised. In that case, claim no foundation currentness, declare the unresolved
-state where relevant, and do not present an older copy as current. This proportionality
+state where relevant, do not present an older copy as current, and rely on no foundation
+content that was not bound as mechanism A directs. This proportionality
 concerns dependence on the foundation only. It never supplies missing authority.
 
 A project may carry a thin pointer to this distribution in a startup surface it already has.
