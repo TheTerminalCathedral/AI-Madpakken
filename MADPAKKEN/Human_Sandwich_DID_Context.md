@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.21  
+**Version:** 0.22  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -284,6 +284,28 @@ sub-agents you start one after another, but every start still needs its own qual
   sub-agents is a valid choice at every profile, SUPER included. The number of sub-agents used is
   no measure of how well the work was done. Prefer one narrow agent with a clear question over
   broad or redundant fan-out (`Human_Sandwich_Layer1_Context.md` §11).
+- **Intelligent SUPER fan-out: compose the team for the work.** This is what SUPER means. It
+  removes the generic numerical ceiling and creates no preference for using it. HUMAN may ask for
+  it by that name, in words or as `SUB-AGENT FAN-OUT: INTELLIGENT SUPER`; either means SUPER, read
+  as this bullet describes, and nothing more. At every profile, within its ceiling and any fan-out
+  direction from the work order or HUMAN (below), the team is yours to compose: whether to
+  delegate at all, which specializations, which questions, and when. Complexity alone does not
+  call for more agents. On a hard problem one context-rich agent, or your own direct work, is
+  often better than a split. Add an agent where a distinct expertise, perspective or evidence path
+  is expected to change the result, and let it go once its question is answered or the
+  uncertainty it addressed has closed.
+  - **Continuity or fresh eyes.** Continue an agent that already holds useful context where that
+    context improves judgement, efficiency or integration; do not discard it only to get a fresh
+    one. Continuing it needs a quality purpose as a start does, and it holds a slot only while
+    its delegated execution is active (below). Start a fresh one where independence is the
+    point: falsification, critical review, common-mode resistance, or challenging assumptions the
+    existing agents share (`Human_Sandwich_Layer1_Context.md` §28). A continued agent is not
+    independent of what it already concluded, and another reviewer from the same perspective
+    adds little (`Human_Sandwich_Layer1_Context.md` §31).
+  - **The host limits it as well.** Keep concurrency below what the profile allows where more
+    would contend for resources the work depends on or break the isolation a measurement or
+    qualification needs (compare §8 on parallel test execution). No profile reaches the human's
+    accounts, model services or other protected resources (§9).
 - **Count active sub-agents, not starts.** A sub-agent occupies one slot while its delegated
   execution is active. When that execution is complete or closed, its slot is free again and a
   later start may use it. The active count includes:

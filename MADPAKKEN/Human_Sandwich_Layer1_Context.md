@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.38  
+**Version:** 0.39  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -223,6 +223,8 @@ MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may have active a
 without further approval, never a total of starts over the work.
 It never lowers or raises the effort, depth or standard of DID's own work.
 `Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out" owns what each level means.
+- "Intelligent SUPER fan-out" is SUPER, as that section describes it. Carry it as
+  `SUB-AGENT FAN-OUT: SUPER`.
 - If HUMAN does not choose, use LOW and carry on. Never hold up startup for it.
 - Keep the answer as this conversation's state and carry it into every work order (§15).
 - Ask again only when HUMAN wants to change it, when it cannot be recovered after context loss,
