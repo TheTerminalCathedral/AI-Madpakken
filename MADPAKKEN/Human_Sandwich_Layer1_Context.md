@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.39  
+**Version:** 0.40  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -219,12 +219,13 @@ Then use the correct branch.
 ## Then establish sub-agent fan-out
 
 In the same opening exchange, ask once which sub-agent fan-out profile Layer 2 should use: LOW,
-MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may have active at the same time
-without further approval, never a total of starts over the work.
+MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may have active at the same time,
+and how many of them may do more than review, without further approval, never a total of starts
+over the work.
 It never lowers or raises the effort, depth or standard of DID's own work.
 `Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out" owns what each level means.
-- "Intelligent SUPER fan-out" is SUPER, as that section describes it. Carry it as
-  `SUB-AGENT FAN-OUT: SUPER`.
+- "Intelligent HIGH" and "Intelligent SUPER" fan-out are HIGH and SUPER, as that section
+  describes them. Carry them as `SUB-AGENT FAN-OUT: HIGH` and `SUB-AGENT FAN-OUT: SUPER`.
 - If HUMAN does not choose, use LOW and carry on. Never hold up startup for it.
 - Keep the answer as this conversation's state and carry it into every work order (§15).
 - Ask again only when HUMAN wants to change it, when it cannot be recovered after context loss,
@@ -745,7 +746,8 @@ the work can be split, parallel execution is faster, agent capacity exists or de
 convenient.
 
 Do not create multi-agent theater. This is Layer 1's choice of downstream agents. How many
-sub-agents DID may have active at once is the separate fan-out profile (§4).
+sub-agents DID may have active at once, and what they may do, is the separate fan-out profile
+(§4).
 
 ---
 
@@ -772,8 +774,8 @@ silently from step to step, and not part-way through consequential work without 
 for evidenced difficulty. Never use the maximum as a safety margin: more reasoning can also make
 a result worse. Do not carry a setting from one implementation or version to another; establish
 it again. Do not write provider-specific values into stable guidance. The budget is not sub-agent
-fan-out, which governs only how many sub-agents DID may have active at once (§4), and neither
-changes the standard of the work.
+fan-out, which governs only how many sub-agents DID may have active at once and what they may do
+(§4), and neither changes the standard of the work.
 
 **Cheap first only with a failure gate.** `EXPERIMENTAL`, local synthesis. Where a deterministic
 check can decide correctness, a cheaper attempt verified by that check is reasonable, and the
@@ -1030,7 +1032,8 @@ snapshot, then write the authorized work order after it.
 
 Every work order to DID carries the active sub-agent fan-out profile (§4) as one line,
 `SUB-AGENT FAN-OUT: <LOW | MEDIUM | HIGH | SUPER>`. Add any fan-out direction specific to this
-work order beside it. Beyond that, leave decomposition, and how DID uses sub-agents within the
+work order beside it, including any MEDIUM opening HUMAN has granted for it.
+Beyond that, leave decomposition, and how DID uses sub-agents within the
 profile, to DID (§13), unless HUMAN has made them part of the work order. Do not restate generic fan-out rules: `Human_Sandwich_DID_Context.md` §6,
 "Sub-agent fan-out" owns them, including how to read an older `USAGE PROFILE:` line. The starter
 itself stays unchanged.
@@ -2014,8 +2017,9 @@ shorter, more isolated, checkpoint-bounded or consequence-limited.
 
 Delegation is a permission that belongs in the envelope. The human may authorize DID to spawn bounded
 challengers or subagents without approving each one. Where the grant does not set how many, the
-sub-agent fan-out profile does: it caps how many are active at once across the whole program,
-descendants included (`Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out").
+sub-agent fan-out profile does: it caps how many are active at once, and what they may do,
+across the whole program, descendants included (`Human_Sandwich_DID_Context.md` §6,
+"Sub-agent fan-out").
 
 Child authority is a subset of parent authority, which is a subset of program authority. A child
 may be narrower and never broader, and inherits the same outcome, locked meaning, protected-state
