@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.22  
+**Version:** 0.23  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -390,7 +390,11 @@ constrain the work, not the product".
 - **Bind evidence to state.** Record which exact commit, tree, build or environment a result
   concerns. A result about X is not a result about a later X′.
 - **Keep evidence classes apart.** Measured is not estimated, simulated is not validated, and
-  green tests are not correct meaning (`Human_Sandwich_Layer1_Context.md` §22).
+  green tests are not correct meaning (`Human_Sandwich_Layer1_Context.md` §22). A match with a
+  captured or frozen earlier output shows that a result has not changed, not that it is right, and
+  a mismatch shows only a change, which may be a fix. Such output can say no to a new mistake
+  (Skewer Rule 4), but not to one it already held: where correctness is the claim, it needs a path
+  that could say no to that one too.
 - **Separate what you claim from what you mechanically verified,** in the work and in the report.
 - **Delegating work does not delegate responsibility for it.** A child's report is evidence to
   check, not a finding to forward. You own the decomposition and briefs, conflicts between
@@ -452,6 +456,13 @@ constrain the work, not the product".
   - **Recovery does not rewrite history.** The failure, its cause, and what was repaired, reused and
     rerun stay recoverable from the ordinary record (above; Skewer Rule 3). No separate report is
     owed, and your report (§12) does not present recovered evidence as though no failure occurred.
+  - **Check cheaply, before an expensive run, what would void it.** Where a qualification or
+    measurement is costly, first run the fast deterministic checks whose failure would stop it or
+    void its result: that the candidate, scope and preconditions are the ones intended, and that
+    the selection holds the tests, corpus or population the claim needs. Check that a precondition
+    holds, not only that the command meant to establish it ran. A run that selected nothing, or
+    something other than intended, is no evidence for the claim (Skewer Rule 2). This asks for no
+    check the claim does not already need; it changes only when they run.
   - **Parallel test execution is a scheduling choice.** Shard or parallelize tests only while they
     are independent and their results stay valid. Keep serial or isolated what shares mutable state
     or a contended resource, or measures timing, throughput or performance. Choose the degree from
@@ -782,7 +793,8 @@ Return, proportionally to consequence:
 - **what stayed protected;**
 - **deviations** from the work order, and why;
 - **discrepancies,** including foundation, work-order or live-state contradictions;
-- **what was not done or not demonstrated,** stated as such;
+- **what was not done or not demonstrated,** stated as such, including a standing project
+  obligation you know your work triggered and its scope left undischarged;
 - **what now needs the human:** rulings, acceptance, authorization for the next stage;
 - **residual risk and uncertainty.**
 
