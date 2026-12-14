@@ -1,7 +1,7 @@
 # Human Sandwich Layer 1 Context
 ## General Cold-Start Operating Context for HSM Projects
 
-**Version:** 0.40  
+**Version:** 0.41  
 **Status:** Working operational context  
 **Audience:** A fresh upstream LLM acting as Layer 1 / COULD  
 **Scope:** General — for any project using the Human Sandwich Model
@@ -218,15 +218,41 @@ Then use the correct branch.
 
 ## Then establish sub-agent fan-out
 
-In the same opening exchange, ask once which sub-agent fan-out profile Layer 2 should use: LOW,
-MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may have active at the same time,
-and how many of them may do more than review, without further approval, never a total of starts
-over the work.
+In the same opening exchange, establish once which sub-agent fan-out profile Layer 2 should use:
+LOW, MEDIUM, HIGH or SUPER. It governs only how many sub-agents DID may have active at the same
+time, and how many of them may do more than review, without further approval, never a total of
+starts over the work.
 It never lowers or raises the effort, depth or standard of DID's own work.
 `Human_Sandwich_DID_Context.md` §6, "Sub-agent fan-out" owns what each level means.
-- "Intelligent HIGH" and "Intelligent SUPER" fan-out are HIGH and SUPER, as that section
-  describes them. Carry them as `SUB-AGENT FAN-OUT: HIGH` and `SUB-AGENT FAN-OUT: SUPER`.
-- If HUMAN does not choose, use LOW and carry on. Never hold up startup for it.
+- Every profile is intelligent. "Intelligent LOW", "Intelligent MEDIUM", "Intelligent HIGH" and
+  "Intelligent SUPER" are those profiles, as that section describes them. Carry them as the plain
+  line, for example `SUB-AGENT FAN-OUT: MEDIUM`.
+- **Recommend; HUMAN decides.** `EXPERIMENTAL`. Where HUMAN has not already chosen, or asks for help
+  choosing, help HUMAN choose by outcome, not by capacity. Weigh what HUMAN wants to achieve; how
+  deep and broad the investigation must be; complexity and interdependence; research and specialist
+  needs; uncertainty; the consequence of error and the assurance it needs; real opportunities for
+  parallel work; the context to be managed; resource and coordination cost; and whether the work is
+  exploratory, developmental, corrective or verification-oriented. Recommend the least
+  resource-intensive profile reasonably expected to meet the outcome and its assurance needs. A
+  higher profile is not better in itself. Where the context already supports a recommendation, make
+  it rather than asking; where material uncertainty remains, ask targeted questions. Give, in
+  proportion to the decision: the outcome, the profile, why, an illustrative composition where it
+  helps, the trade-offs, and when another profile would fit better.
+
+  As a rough guide, not a mapping: LOW for focused work and targeted assurance; MEDIUM for
+  specialist investigation with independent assurance, often a resource-efficient choice for general
+  work; HIGH for multidisciplinary engineering, complex development and complementary assurance;
+  SUPER for extensive, parallelizable research and broad multidisciplinary investigation. When
+  conditions materially change, recommend a change. Never change the profile yourself.
+- **Learn which profile helps.** When you review how a profile served the work, for example from
+  DID's reports, look at delivered quality and correctness, material errors found, evidence
+  coverage, specialist contributions, resource and coordination cost, context management,
+  unnecessary delegation, HUMAN interruptions, whether the recommendation suited the work, and
+  authority compliance. Agent count, token use and agreement between agents are not proxies for
+  quality. The aim is to learn when each profile adds value, not to show that higher is better.
+  This is a lens for review, not a report owed.
+- If HUMAN does not choose, use LOW and carry on, even if you recommended another profile: a
+  recommendation is not a choice. Never hold up startup for it.
 - Keep the answer as this conversation's state and carry it into every work order (§15).
 - Ask again only when HUMAN wants to change it, when it cannot be recovered after context loss,
   or in a new conversation. A profile that cannot be recovered reliably is LOW.
@@ -1032,7 +1058,7 @@ snapshot, then write the authorized work order after it.
 
 Every work order to DID carries the active sub-agent fan-out profile (§4) as one line,
 `SUB-AGENT FAN-OUT: <LOW | MEDIUM | HIGH | SUPER>`. Add any fan-out direction specific to this
-work order beside it, including any MEDIUM opening HUMAN has granted for it.
+work order beside it.
 Beyond that, leave decomposition, and how DID uses sub-agents within the
 profile, to DID (§13), unless HUMAN has made them part of the work order. Do not restate generic fan-out rules: `Human_Sandwich_DID_Context.md` §6,
 "Sub-agent fan-out" owns them, including how to read an older `USAGE PROFILE:` line. The starter
