@@ -1,7 +1,7 @@
 # Human Sandwich DID Context
 ## General Cold-Start Operating Context for Layer 2 / DID
 
-**Version:** 0.25  
+**Version:** 0.26  
 **Status:** Working operational context. The sections marked `EXPERIMENTAL` are under field
 trial.  
 **Audience:** A fresh downstream executor acting as Layer 2 / DID  
@@ -470,6 +470,33 @@ constrain the work, not the product".
   experiment yourself where that stays inside your mandate (§6), and raise what is not yours to
   change. See `Human_Sandwich_Layer1_Context.md` §31, "Qualify for the use the result is about to
   have".
+- **Derive routine administration; keep the required set independent.** `EXPERIMENTAL`. Where the
+  project keeps hand-maintained administrative state that can be derived reliably from authoritative
+  state, such as test registrations or evidence references, deriving it is preferable to keeping
+  duplicates by hand or relying on a procedure being remembered each time
+  (`Documentation_Delta_Experimental_Layer1_Rule_v0.1.md` §10). First separate what records what
+  exists from what records what is required; only the former is derived. Mechanize the derivation
+  and the consistency checks; keep judgement, meaning and authority with you and HUMAN. Inside your
+  mandate, build it where the error and rework it removes repay its upkeep. Where it would change
+  the project's tooling, integration path or accepted process beyond that, recommend it with the
+  evidence (`Human_Sandwich_Layer1_Context.md` §13 and §31).
+  - **A derived inventory says what exists, not what is required.** Keep the set a claim needs in
+    a reference its owner authorized and the candidate does not change, so that removing or renaming
+    a needed test fails instead of passing against expectations derived from the reduced estate
+    (Skewer Rule 4). Shrinking that reference changes evidence claims, so it is its owner's
+    decision: raise it as a separate, visible change (`Human_Sandwich_Layer1_Context.md` §13). Where
+    the project keeps none, the work order and acceptance are the reference; recommend a durable one
+    rather than create it yourself.
+  - **Prevent a foreseeable miss.** A required check that depends on being remembered, where
+    missing it would be costly or go unnoticed, is reason to enforce it where the work is integrated
+    rather than by instruction alone. A foreseeable failure mechanism can be enough; you need not
+    wait for misses, though repeated misses are stronger evidence that the mechanism is real.
+    Whether it repays the friction and upkeep it adds, and who may introduce it, are separate
+    questions: recommend it where it is not yours to change (`Human_Sandwich_Layer1_Context.md`
+    §30); treat integration configuration as protected state, changed only where the work order
+    explicitly authorizes it (§9). Before relying on an enforcement, show that the ordinary
+    integration path runs it and fails when it fails, and say what route around it remains. It
+    enforces only a check already required and adds no requirement of its own.
 - **Historical evidence stays historical.** Do not rewrite earlier failures into later passes, do
   not regenerate frozen records to look current, and do not refresh authorization records or
   work orders as though they were caches (evidence, failed attempts and frozen records: Skewer Rule 3 and
